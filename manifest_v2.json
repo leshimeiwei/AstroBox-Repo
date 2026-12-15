@@ -1,0 +1,41 @@
+{
+  "item": {
+    "id": "com.leshimeiwei.mahjong",
+    "restype": "quick_app",
+    "name": "腕上麻将",
+    "description": "抬腕，开一桌。和三位电脑牌友打麻将，血流成河、红中血流、血战到底、大众麻将，四种玩法随时切换。正俯视牌桌配双排手牌，一眼看清手牌和牌河。点一下选牌，再点一次出牌；不确定怎么打，可以先看看听牌提示。\n\n四种难度都能免费练习。红中血流支持红中百搭，摸到发财还能自选一张牌。临时有事可以托管，也能保存牌局，下次接着打。打完可查每笔得分、战绩和段位。\n\n离线单机，无需登录。欢乐豆仅用于本地计分，不可充值、交易或兑换。",
+    "preview": [
+      "media/preview/01_大厅与对局.png",
+      "media/preview/02_发财选牌与计分.png",
+      "media/preview/03_结算与战绩.png",
+      "media/preview/04_两排手牌.jpg",
+      "media/preview/05_四种玩法.jpg",
+      "media/preview/06_红中血流.jpg",
+      "media/preview/07_计分与结算.jpg",
+      "media/preview/08_版权声明.jpg"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "leshimeiwei",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw6": {
+      "version": "1.0.1",
+      "file_name": "downloads/Watch6_Mahjong_1.0.1.rpk",
+      "versionCode": 7,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.0.1 首发：四种单机麻将玩法，支持双排手牌、听牌提示、托管和断点续局。更新一条牌面，计分提示改为固定显示，修复结算按钮偶发缺字，并减少对局中的重复刷新。"
+        }
+      ]
+    }
+  },
+  "ext": {}
+}
