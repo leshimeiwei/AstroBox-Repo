@@ -3,7 +3,7 @@
     "id": "com.leshimeiwei.mahjong",
     "restype": "quick_app",
     "name": "腕上麻将",
-    "description": "抬腕，开一桌。和三位电脑牌友打麻将，血流成河、红中血流、血战到底、大众麻将，四种玩法随时切换。正俯视牌桌配双排手牌，一眼看清手牌和牌河。点一下选牌，再点一次出牌；不确定怎么打，可以先看看听牌提示。\n\n四种难度都能免费练习。红中血流支持红中百搭，摸到发财还能自选一张牌。临时有事可以托管，也能保存牌局，下次接着打。打完可查每笔得分、战绩和段位。\n\n离线单机，无需登录。欢乐豆仅用于本地计分，不可充值、交易或兑换。",
+    "description": "抬腕，开一桌。和三位电脑牌友打麻将，血流成河、红中血流、血战到底、大众麻将，四种玩法随时切换。正俯视牌桌配双排手牌，一眼看清手牌和牌河。点一下选牌，再点一次出牌；不确定怎么打，可以先看看听牌提示。\n\n四种难度都能免费练习。红中血流支持红中百搭，摸到发财还能自选一张牌。临时有事可以托管，也能保存牌局，下次接着打。打完可查每笔得分、战绩和段位。\n\n离线单机，无需登录。欢乐豆仅用于本地计分，不可充值、交易或兑换。\n\n本次更新新增9款大屏设备：REDMI Watch 5/5 eSIM、小米手环9 Pro/10 Pro、小米 Watch S4系列、S4 15周年纪念版、S4 41mm、S5系列与S5 41mm。针对不同屏幕单独优化布局与触控，保持经典四种麻将玩法。原 Watch 6 版本保留。",
     "preview": [
       "media/preview/01_大厅与对局.png",
       "media/preview/02_发财选牌与计分.png",
@@ -33,6 +33,105 @@
         {
           "version": "1.0.1",
           "content": "1.0.1 首发：四种单机麻将玩法，支持双排手牌、听牌提示、托管和断点续局。更新一条牌面，计分提示改为固定显示，修复结算按钮偶发缺字，并减少对局中的重复刷新。"
+        }
+      ]
+    },
+    "xmrw5": {
+      "version": "1.0.2",
+      "file_name": "downloads/Mahjong_Watch5_432x514_1.0.2.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "新增大屏适配，保留四种麻将玩法和双排手牌。"
+        }
+      ]
+    },
+    "xmrw5xring": {
+      "version": "1.0.2",
+      "file_name": "downloads/Mahjong_Watch5_432x514_1.0.2.rpk",
+      "versionCode": 8,
+      "updatelogs": [
+        {
+          "version": "1.0.2",
+          "content": "新增大屏适配，保留四种麻将玩法和双排手牌。"
+        }
+      ]
+    },
+    "xmb9p": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_BandPro_336x480_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmb10p": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_BandPro_336x480_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmws4": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_Round466_466x466_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmws4xring": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_Round466_466x466_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmws441": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_Round466_466x466_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmws541": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_Round466_466x466_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
+        }
+      ]
+    },
+    "xmws5": {
+      "version": "1.0.3",
+      "file_name": "downloads/Mahjong_Round480_480x480_1.0.3.rpk",
+      "versionCode": 9,
+      "updatelogs": [
+        {
+          "version": "1.0.3",
+          "content": "新增大屏适配，优化圆屏和Pro手环布局，修复换牌后临时牌残留问题。"
         }
       ]
     }
